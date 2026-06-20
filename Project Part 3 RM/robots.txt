@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /CSS/
+Disallow: /JS/
+Disallow: /Images/
+Allow: /
+
+Sitemap: https://rethabilemoeng72.github.io/Project-Part-1/sitemap.xml
